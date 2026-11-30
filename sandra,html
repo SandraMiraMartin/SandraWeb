@@ -1,0 +1,73 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>Sandra Mira</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+        <link rel="stylesheet" href="assets/css/baloncesto.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    </head>
+    <body class="is-preload">
+        <div id="wrapper">
+			<div id="bg"></div>
+			<div id="overlay"></div>
+            <div id="main">
+                <!-- Título -->
+                <header id="header">
+                    <h1>Experiencia deportiva</h1>
+                    <p>Entrenadora de baloncesto &nbsp;&bull;&nbsp; Gestión deportiva 4</p>
+                </header>
+
+                <!-- Experiencia -->
+                <section id="experiencia">
+
+                    <!-- Fotografía -->
+                    <div class="foto-entrenamiento">
+                        <img src="assets/css/images/entrenamiento.png"
+                            alt="Entrenamiento de baloncesto">
+                    </div>
+
+                    <!-- Entrenamiento -->
+                    <div class="bloque-experiencia">
+                        <h2>Entrenamiento y dirección deportiva</h2>
+
+                        <ul>
+                            <li>Planificación y desarrollo de entrenamientos adaptados a distintas edades y niveles.</li>
+
+                            <li>Dirección de equipos en partidos y competiciones oficiales y amistosas.</li>
+
+                            <li>Seguimiento de la evolución deportiva y personal de las jugadoras/es.</li>
+
+                            <li>Coordinación con cuerpo técnico, dirección del club y familias, fomentando valores de trabajo en equipo, respeto y disciplina.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Gestión -->
+                    <div class="bloque-experiencia">
+                        <h2>Gestión y coordinación</h2>
+
+                        <ul>
+                            <li>Gestión administrativa y organizativa del campus: presupuestos, usuarios, grupos y recursos.</li>
+
+                            <li>Coordinación de monitores y gestión de instalaciones y servicios.</li>
+                        </ul>
+                    </div>
+
+                </section>
+            </div>
+       
+        <!-- Footer -->
+			<footer id="footer">
+				<span class="copyright">&copy; Creado por Sandra Mira Martín.</span>
+			</footer>
+         </div>    
+        <script>
+			window.onload = function() { document.body.classList.remove('is-preload'); }
+			window.ontouchmove = function() { return false; }
+			window.onorientationchange = function() { document.body.scrollTop = 0; }
+		</script>
+    </body>
+</html>    
+
+

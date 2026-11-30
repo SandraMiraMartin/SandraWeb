@@ -1,11 +1,6 @@
 @import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,900");
 @import url("fontawesome-all.min.css");
 
-/*
-	Aerial by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
-*/
 
 html, body, div, span, applet, object,
 iframe, h1, h2, h3, h4, h5, h6, p, blockquote,
@@ -209,7 +204,7 @@ input, select, textarea {
 		width: 100%;
 	}
 
-/* BG */
+/* Fondo */
 
 
 	/* Fondo panorámico animado */
@@ -1048,7 +1043,7 @@ input, select, textarea {
 		height: 100%;
 
 		background-color: #10182b;
-		background-image: url("./images/Fondo.png");
+		background-image: url("./images/Fondo1.png");
 		background-repeat: no-repeat;
 		background-position: center center;
 		background-size: cover;

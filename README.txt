@@ -1,64 +1,57 @@
-Aerial by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+# Sandra Mira Martín – Currículum Web
 
+## Sobre mí
 
-This is Aerial, a single page, single screen responsive site template. Real simple.
-Makes heavy use of CSS animation (something I've been messing with a lot lately).
-Should work well as a landing page that just directs folks to your stuff elsewhere
-on the www. Sass sources are also included, so if you've never used Sass and you're
-interested in giving it a try, head on over to sass-lang.com (and if not, you can
-safely delete the "sass/" folder).
+¡Hola! Soy Sandra Mira Martín y este es mi currículum web personal.
 
-The scrolling mountainous background was derived from "Icefields" by Ryan Schroeder,
-a talented photographer from Vancouver who graciously released it on Unsplash under
-the CC0 license. Be sure to check out his other stuff over at flickr (link below)
-as well as all the other kickass CC0-licensed images at Unsplash (unsplash.com).
+He creado esta página para presentar mi trayectoria académica y profesional, mostrar mis conocimientos en desarrollo de software y compartir mi experiencia tanto en el ámbito tecnológico como en el deportivo.
 
-Questions/comments/issues = just email or find me on Twitter. Have fun!
+El objetivo de este proyecto es disponer de un espacio donde reunir mi formación, experiencia y habilidades de una forma visual, accesible y dinámica.
 
-AJ
-aj@lkn.io | @ajlkn
+## Acceso a la página web
 
+Puedes visitar mi currículum web a través del siguiente enlace:
 
-The Scrolling Background:
+**[Ver mi currículum web](https://sandramiramartin.github.io/SandraWeb/)**
 
-	This relies entirely on CSS to do its thing, which is cool, but that makes
-	changing it a bit weird/tricky at first. You can still use pretty much any image
-	you want, but for best results make sure yours is:
+## Contenido de la página
 
-	- Horizontally tileable.
-	- Wide and short.
-	- About 1500px wide.
-	- Fades to a solid color either at the top of bottom (which is used to fill
-	  the empty space above or below your image).
+La web está organizada en diferentes apartados:
 
-	Now, there are two ways to use it: with CSS, or with Sass:
+- **Presentación:** información personal y perfil profesional.
+- **Experiencia laboral:** trayectoria profesional, prácticas y proyectos relacionados con el desarrollo de software y la formación.
+- **Experiencia deportiva:** trayectoria como entrenadora de baloncesto y participación en tareas de gestión y coordinación deportiva.
 
-	CSS:
+## Tecnologías utilizadas
 
-		Look for this line in css/style.css (line 108 as of this writing):
+Para desarrollar esta página web he utilizado:
 
-			background: #348cb2 url("images/bg.jpg") bottom left;
+- HTML5: estructura y organización del contenido.
+- CSS3: diseño, estilos, distribución y adaptación visual.
+- JavaScript: pequeñas funcionalidades e interacciones.
+- GitHub Pages: publicación y alojamiento de la página web.
 
-		and use it to set the page background color, URL, and placement of
-		your image. It should be as close to 1500px wide as you can get it.
+## Estructura del proyecto
 
-	Sass:
+```text
+SandraWeb/
+│
+├── index.html
+├── laboral.html
+├── baloncesto.html
+│
+└── assets/
+    └── css/
+        ├── main.css
+        ├── laboral.css
+        ├── baloncesto.css
+        └── images/
+```
 
-		Set the value of $bg to the page background color, URL, and placement
-		of your image. Change $bg-width if your image is something other than
-		1500px wide.
+## Objetivo del proyecto
 
+Este proyecto nace con la intención de crear una presentación profesional propia, poner en práctica conocimientos de desarrollo web y facilitar el acceso a mi currículum desde cualquier dispositivo.
 
-Credits:
+---
 
-	Background Image:
-		Ryan Schroeder via Unsplash (unsplash.com - CC0 licensed)
-			"Icefields" (flickr.com/photos/ryanschroeder/11876741703)
-
-	Icons:
-		Font Awesome (fontawesome.io)
-
-	Other:
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+**Creado por Sandra Mira Martín**

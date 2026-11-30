@@ -152,3 +152,25 @@ body {
         line-height: 1.5em;
     }
 }
+/* Botón volver al inicio */
+.volver-inicio {
+    margin-bottom: 2em;
+    text-align: left;
+}
+
+.boton-volver {
+    display: inline-block;
+    padding: 0.7em 1.3em;
+    color: #ffffff;
+    background: rgba(65, 105, 225, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: background 0.3s ease;
+}
+
+.boton-volver:hover {
+    background: #4169E1;
+    color: #ffffff;
+}
